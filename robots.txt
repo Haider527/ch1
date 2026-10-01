@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://splendid-chimera-209914.netlify.app/sitemap.xml
